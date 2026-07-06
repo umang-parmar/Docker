@@ -1,0 +1,2 @@
+docker run -it run ubuntu :- Docker starts container for me for docker image
+docker :- For Help
